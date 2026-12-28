@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">ULTRON 20.0</string>
+    <string name="accessibility_service_label">ULTRON 20.0</string>
+    <string name="accessibility_service_description">Allows ULTRON 20.0 to read on-screen controls and perform requested taps, scrolling, typing, and navigation when you ask. Banking, wallet, and password apps are strictly blocked.</string>
+    <string name="notification_channel_name">ULTRON 20.0 Service</string>
+    <string name="notification_channel_description">Keeps ULTRON 20.0 ready for wake word and active voice sessions.</string>
+    <string name="notification_title">ULTRON 20.0</string>
+    <string name="notification_status_standby">Standby — listening for wake phrase</string>
+    <string name="notification_status_live">Voice session active</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="settings_label">settings</string>
+    <string name="back_label">back</string>
+    <string name="power_label_active">SYSTEM ACTIVE</string>
+    <string name="power_label_inactive">SYSTEM OFFLINE</string>
+    <string name="state_off">offline</string>
+    <string name="state_standby">standby</string>
+    <string name="state_listening">listening…</string>
+    <string name="state_thinking">thinking…</string>
+    <string name="state_speaking">speaking…</string>
+    <string name="state_needs_key">add your api key in settings</string>
+</resources>
